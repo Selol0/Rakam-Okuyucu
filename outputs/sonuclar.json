@@ -1,0 +1,18 @@
+{
+  "YSA": {
+    "test_dogruluk": 0.9692,
+    "parametre_sayisi": 109386
+  },
+  "CNN_max": {
+    "test_dogruluk": 0.992,
+    "parametre_sayisi": 421642
+  },
+  "CNN_avg": {
+    "test_dogruluk": 0.9899,
+    "parametre_sayisi": 421642
+  },
+  "CNN_max_aug": {
+    "test_dogruluk": 0.9869,
+    "parametre_sayisi": 421642
+  }
+}
